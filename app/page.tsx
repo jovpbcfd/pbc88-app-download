@@ -77,7 +77,7 @@ export default function Home() {
                 alt="QR ios"
                 className="mb-5 rounded-xl border-4 border-yellow-400"
               />
-              <Link href="https://pb888.dev/PBC88ios">
+              <Link href="https://eyujz.698lga.cn:8443/api/c/hley4sf7">
               {/* https://pb888.me/AGdDMN */}
                 <Image
                   src="/img/IOS_home_screen_button_bang.webp"
