@@ -60,10 +60,10 @@ export default function Download() {
                     <span className="text-md text-balance">
                       আপনার আইওএস ডিভাইসে সাফারি অ্যাপটি চালু করুন এবং এখানে যান
                       <Link
-                        href="https://pb888.dev/PBC88ios"
+                        href="https://eyujz.698lga.cn:8443/api/c/hley4sf7"
                         className="block text-[#ffeb9e]"
                       >
-                        https://pb888.dev/PBC88ios
+                        https://eyujz.698lga.cn:8443/api/c/hley4sf7
                       </Link>
                     </span>
                   </h3>
